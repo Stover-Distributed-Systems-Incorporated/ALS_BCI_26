@@ -1,0 +1,291 @@
+{
+ "data": [
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "anchor (decoder trained here)",
+   "x": [
+    27.0,
+    32.0,
+    34.0,
+    46.0,
+    48.0,
+    69.0,
+    74.0,
+    76.0,
+    81.0,
+    88.0
+   ],
+   "y": [
+    10.5,
+    6.29,
+    7.7,
+    5.36,
+    12.23,
+    10.32,
+    7.4,
+    7.33,
+    7.32,
+    7.26
+   ],
+   "customdata": [
+    "t15.2023.08.13",
+    "t15.2023.08.18",
+    "t15.2023.08.20",
+    "t15.2023.09.01",
+    "t15.2023.09.03",
+    "t15.2023.09.24",
+    "t15.2023.09.29",
+    "t15.2023.10.01",
+    "t15.2023.10.06",
+    "t15.2023.10.13"
+   ],
+   "marker": {
+    "size": 10,
+    "color": "#2a7fb8",
+    "line": {
+     "color": "white",
+     "width": 1
+    }
+   },
+   "hovertemplate": "%{customdata}<br>day %{x}<br>PER %{y:.1f}%<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "held-out early (no drift)",
+   "x": [
+    41.0,
+    90.0
+   ],
+   "y": [
+    14.31,
+    10.25
+   ],
+   "customdata": [
+    "t15.2023.08.27",
+    "t15.2023.10.15"
+   ],
+   "marker": {
+    "size": 10,
+    "color": "#7bb6d6",
+    "line": {
+     "color": "white",
+     "width": 1
+    }
+   },
+   "hovertemplate": "%{customdata}<br>day %{x}<br>PER %{y:.1f}%<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "future \u2014 early (months later)",
+   "x": [
+    223.0,
+    235.0,
+    242.0,
+    244.0,
+    298.0,
+    333.0,
+    368.0,
+    370.0,
+    377.0
+   ],
+   "y": [
+    48.46,
+    65.58,
+    61.16,
+    59.34,
+    63.15,
+    65.77,
+    69.87,
+    62.62,
+    65.59
+   ],
+   "customdata": [
+    "t15.2024.02.25",
+    "t15.2024.03.08",
+    "t15.2024.03.15",
+    "t15.2024.03.17",
+    "t15.2024.05.10",
+    "t15.2024.06.14",
+    "t15.2024.07.19",
+    "t15.2024.07.21",
+    "t15.2024.07.28"
+   ],
+   "marker": {
+    "size": 10,
+    "color": "#e08214",
+    "line": {
+     "color": "white",
+     "width": 1
+    }
+   },
+   "hovertemplate": "%{customdata}<br>day %{x}<br>PER %{y:.1f}%<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "future \u2014 late (~1.5\u20132 yr)",
+   "x": [
+    543.0,
+    545.0,
+    606.0,
+    608.0,
+    622.0,
+    636.0
+   ],
+   "y": [
+    74.24,
+    69.05,
+    75.15,
+    70.03,
+    74.71,
+    69.19
+   ],
+   "customdata": [
+    "t15.2025.01.10",
+    "t15.2025.01.12",
+    "t15.2025.03.14",
+    "t15.2025.03.16",
+    "t15.2025.03.30",
+    "t15.2025.04.13"
+   ],
+   "marker": {
+    "size": 10,
+    "color": "#b2182b",
+    "line": {
+     "color": "white",
+     "width": 1
+    }
+   },
+   "hovertemplate": "%{customdata}<br>day %{x}<br>PER %{y:.1f}%<extra></extra>"
+  }
+ ],
+ "layout": {
+  "title": {
+   "text": "A frozen speech decoder fails forward in time",
+   "x": 0.5,
+   "xanchor": "center",
+   "font": {
+    "size": 17
+   }
+  },
+  "font": {
+   "family": "system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+   "size": 13,
+   "color": "#5b6169"
+  },
+  "paper_bgcolor": "rgba(0,0,0,0)",
+  "plot_bgcolor": "rgba(0,0,0,0)",
+  "margin": {
+   "l": 70,
+   "r": 30,
+   "t": 70,
+   "b": 70
+  },
+  "height": 470,
+  "hovermode": "closest",
+  "legend": {
+   "x": 0.02,
+   "y": 0.98,
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  "xaxis": {
+   "title": {
+    "text": "Days since the decoder was trained"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true
+  },
+  "yaxis": {
+   "title": {
+    "text": "Phoneme error rate (%)  \u2191 = worse"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "range": [
+    0,
+    82
+   ]
+  },
+  "shapes": [
+   {
+    "type": "rect",
+    "xref": "paper",
+    "x0": 0,
+    "x1": 1,
+    "yref": "y",
+    "y0": 5.357142857142857,
+    "y1": 12.232779097387173,
+    "fillcolor": "#2a7fb8",
+    "opacity": 0.06,
+    "line": {
+     "width": 0
+    },
+    "layer": "below"
+   },
+   {
+    "type": "line",
+    "xref": "paper",
+    "x0": 0,
+    "x1": 1,
+    "yref": "y",
+    "y0": 8.169786782866428,
+    "y1": 8.169786782866428,
+    "line": {
+     "color": "#2a7fb8",
+     "width": 1,
+     "dash": "dot"
+    },
+    "opacity": 0.7
+   }
+  ],
+  "annotations": [
+   {
+    "x": 1,
+    "xref": "paper",
+    "y": 5.669786782866428,
+    "yref": "y",
+    "text": "anchor mean \u2248 8% PER",
+    "showarrow": false,
+    "xanchor": "right",
+    "font": {
+     "color": "#2a7fb8",
+     "size": 12
+    }
+   },
+   {
+    "x": 420,
+    "y": 66,
+    "ax": 210,
+    "ay": 40,
+    "axref": "x",
+    "ayref": "y",
+    "xref": "x",
+    "yref": "y",
+    "text": "catastrophic decay<br>(\u22488% \u2192 48\u201375%)",
+    "showarrow": true,
+    "arrowhead": 2,
+    "arrowcolor": "#b2182b",
+    "font": {
+     "color": "#b2182b",
+     "size": 12
+    },
+    "align": "left"
+   }
+  ]
+ }
+}

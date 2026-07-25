@@ -1,0 +1,442 @@
+{
+ "data": [
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "recoverable rotation",
+   "xaxis": "x",
+   "yaxis": "y",
+   "x": [
+    19.35,
+    29.68,
+    38.27,
+    47.14
+   ],
+   "y": [
+    0.737,
+    0.624,
+    0.535,
+    0.453
+   ],
+   "customdata": [
+    "content_rot_55deg",
+    "content_rot_70deg",
+    "content_rot_80deg",
+    "content_rot_88deg"
+   ],
+   "marker": {
+    "size": 11,
+    "color": "#2a924a",
+    "symbol": "circle",
+    "line": {
+     "color": "white",
+     "width": 1
+    }
+   },
+   "hovertemplate": "%{customdata}<br>induced PER %{x:.0f}%<br>agreement %{y:.0%}<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "content-loss / offset",
+   "xaxis": "x",
+   "yaxis": "y",
+   "x": [
+    87.6,
+    77.03,
+    67.22,
+    9.62,
+    9.6,
+    94.53
+   ],
+   "y": [
+    0.078,
+    0.182,
+    0.295,
+    0.936,
+    0.925,
+    0.073
+   ],
+   "customdata": [
+    "proj_k30",
+    "proj_k50",
+    "proj_k70",
+    "diag_gain",
+    "dead_128ch",
+    "affine_offset"
+   ],
+   "marker": {
+    "size": 11,
+    "color": "#b2182b",
+    "symbol": "square",
+    "line": {
+     "color": "white",
+     "width": 1
+    }
+   },
+   "hovertemplate": "%{customdata}<br>induced PER %{x:.0f}%<br>agreement %{y:.0%}<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "realistic mix (right panel)",
+   "xaxis": "x",
+   "yaxis": "y",
+   "x": [
+    55.98
+   ],
+   "y": [
+    0.271
+   ],
+   "customdata": [
+    "mixed_rot80_kill20"
+   ],
+   "marker": {
+    "size": 16,
+    "color": "#5e3c99",
+    "symbol": "star",
+    "line": {
+     "color": "white",
+     "width": 1
+    }
+   },
+   "hovertemplate": "%{customdata}<br>induced PER %{x:.0f}%<br>agreement %{y:.0%}<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "lines+markers",
+   "name": "pure re-orientation (content intact)",
+   "xaxis": "x2",
+   "yaxis": "y2",
+   "x": [
+    0,
+    1,
+    2
+   ],
+   "y": [
+    94.6,
+    98.6,
+    98.9
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#2a924a",
+    "symbol": "circle"
+   },
+   "line": {
+    "color": "#2a924a",
+    "width": 2
+   },
+   "hovertemplate": "pure re-orientation (content intact)<br>iter %{x}<br>%{y:.0f}% recovered<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "lines+markers",
+   "name": "content destroyed (k=70)",
+   "xaxis": "x2",
+   "yaxis": "y2",
+   "x": [
+    0,
+    1,
+    2
+   ],
+   "y": [
+    22.5,
+    26.5,
+    26.9
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#b2182b",
+    "symbol": "square"
+   },
+   "line": {
+    "color": "#b2182b",
+    "width": 2
+   },
+   "hovertemplate": "content destroyed (k=70)<br>iter %{x}<br>%{y:.0f}% recovered<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "lines+markers",
+   "name": "realistic mix @ 56% PER (truth: ~half recoverable)",
+   "xaxis": "x2",
+   "yaxis": "y2",
+   "x": [
+    0,
+    1,
+    2
+   ],
+   "y": [
+    -0.8,
+    -6.1,
+    -6.0
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#5e3c99",
+    "symbol": "star"
+   },
+   "line": {
+    "color": "#5e3c99",
+    "width": 2
+   },
+   "hovertemplate": "realistic mix @ 56% PER (truth: ~half recoverable)<br>iter %{x}<br>%{y:.0f}% recovered<extra></extra>"
+  }
+ ],
+ "layout": {
+  "title": {
+   "text": "Why the question can't be answered on this data",
+   "x": 0.5,
+   "xanchor": "center",
+   "font": {
+    "size": 17
+   }
+  },
+  "font": {
+   "family": "system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+   "size": 13,
+   "color": "#5b6169"
+  },
+  "paper_bgcolor": "rgba(0,0,0,0)",
+  "plot_bgcolor": "rgba(0,0,0,0)",
+  "margin": {
+   "l": 70,
+   "r": 30,
+   "t": 70,
+   "b": 70
+  },
+  "height": 500,
+  "hovermode": "closest",
+  "legend": {
+   "x": 0.02,
+   "y": 1.14,
+   "orientation": "h",
+   "bgcolor": "rgba(0,0,0,0)",
+   "font": {
+    "size": 10.5
+   }
+  },
+  "xaxis": {
+   "title": {
+    "text": "Decoder error the transform induces (% PER)"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "domain": [
+    0,
+    0.44
+   ],
+   "anchor": "y",
+   "range": [
+    0,
+    100
+   ]
+  },
+  "yaxis": {
+   "title": {
+    "text": "Forced-alignment frame agreement"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "anchor": "x",
+   "range": [
+    0,
+    1
+   ],
+   "tickformat": ".0%"
+  },
+  "xaxis2": {
+   "title": {
+    "text": "Refinement iteration"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "domain": [
+    0.56,
+    1.0
+   ],
+   "anchor": "y2",
+   "dtick": 1,
+   "range": [
+    -0.15,
+    2.15
+   ]
+  },
+  "yaxis2": {
+   "title": {
+    "text": "% recovered  (negative = made it worse)"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "anchor": "x2",
+   "range": [
+    -15,
+    110
+   ]
+  },
+  "shapes": [
+   {
+    "type": "rect",
+    "xref": "x",
+    "x0": 62,
+    "x1": 75,
+    "yref": "y",
+    "y0": 0,
+    "y1": 1,
+    "fillcolor": "#b2182b",
+    "opacity": 0.12,
+    "line": {
+     "width": 0
+    },
+    "layer": "below"
+   },
+   {
+    "type": "rect",
+    "xref": "x",
+    "x0": 0,
+    "x1": 20,
+    "yref": "y",
+    "y0": 0,
+    "y1": 1,
+    "fillcolor": "#2a924a",
+    "opacity": 0.08,
+    "line": {
+     "width": 0
+    },
+    "layer": "below"
+   },
+   {
+    "type": "line",
+    "xref": "x",
+    "x0": 47,
+    "x1": 47,
+    "yref": "y",
+    "y0": 0,
+    "y1": 1,
+    "line": {
+     "color": "#b8912a",
+     "width": 1.3,
+     "dash": "dot"
+    }
+   },
+   {
+    "type": "line",
+    "xref": "x2",
+    "x0": -0.2,
+    "x1": 2.2,
+    "yref": "y2",
+    "y0": 0,
+    "y1": 0,
+    "line": {
+     "color": "rgba(128,128,128,0.45)",
+     "width": 1
+    }
+   },
+   {
+    "type": "rect",
+    "xref": "x2",
+    "x0": -0.2,
+    "x1": 2.2,
+    "yref": "y2",
+    "y0": -15,
+    "y1": 0,
+    "fillcolor": "#b2182b",
+    "opacity": 0.06,
+    "line": {
+     "width": 0
+    },
+    "layer": "below"
+   }
+  ],
+  "annotations": [
+   {
+    "x": 0.2,
+    "xref": "paper",
+    "y": 1.06,
+    "yref": "paper",
+    "text": "<b>The instrument breaks where the data lives</b>",
+    "showarrow": false,
+    "font": {
+     "size": 14,
+     "color": "#5b6169"
+    },
+    "xanchor": "center"
+   },
+   {
+    "x": 0.8,
+    "xref": "paper",
+    "y": 1.06,
+    "yref": "paper",
+    "text": "<b>At realistic breakage, it fails silently</b>",
+    "showarrow": false,
+    "font": {
+     "size": 14,
+     "color": "#5b6169"
+    },
+    "xanchor": "center"
+   },
+   {
+    "x": 68,
+    "xref": "x",
+    "y": 0.05,
+    "yref": "y",
+    "text": "real late<br>sessions",
+    "showarrow": false,
+    "font": {
+     "size": 11,
+     "color": "#b2182b"
+    }
+   },
+   {
+    "x": 10,
+    "xref": "x",
+    "y": 0.05,
+    "yref": "y",
+    "text": "calibration<br>validated here",
+    "showarrow": false,
+    "font": {
+     "size": 11,
+     "color": "#2a924a"
+    }
+   },
+   {
+    "x": 48,
+    "xref": "x",
+    "y": 0.93,
+    "yref": "y",
+    "text": "max PER a pure<br>recoverable rotation<br>can even produce",
+    "showarrow": false,
+    "xanchor": "left",
+    "font": {
+     "size": 10.5,
+     "color": "#8a6d1f"
+    }
+   }
+  ]
+ }
+}

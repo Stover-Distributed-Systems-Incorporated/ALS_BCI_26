@@ -1,0 +1,5 @@
+Created (UTC): 2026-07-25T17:27:16Z
+Purged project-relative path: data/
+Files hashed: 687
+Directory bytes before deletion: 66671232862
+Digest algorithm: SHA-256

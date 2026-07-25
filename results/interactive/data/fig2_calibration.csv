@@ -1,0 +1,8 @@
+panel,label,pct_recovered
+A,gradient-fit gentle,0.0
+A,gradient-fit aggressive,-229.9
+A,closed-form Procrustes,99.8
+B,content re-orientation,100.3
+B,full-space rotation,57.2
+B,content destroyed,29.2
+B,nothing wrong,0.0

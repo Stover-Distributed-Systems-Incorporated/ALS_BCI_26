@@ -1,0 +1,6 @@
+[submodule "foundations/nejm-brain-to-text"]
+	path = foundations/nejm-brain-to-text
+	url = https://github.com/Neuroprosthetics-Lab/nejm-brain-to-text.git
+[submodule "foundations/speechBCI"]
+	path = foundations/speechBCI
+	url = https://github.com/fwillett/speechBCI.git

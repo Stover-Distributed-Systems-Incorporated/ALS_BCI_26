@@ -1,0 +1,494 @@
+{
+ "data": [
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "anchor",
+   "xaxis": "x",
+   "yaxis": "y",
+   "x": [
+    27.0,
+    32.0,
+    34.0,
+    46.0,
+    48.0,
+    69.0,
+    74.0,
+    76.0,
+    81.0,
+    88.0,
+    95.0
+   ],
+   "y": [
+    44.6,
+    41.3,
+    36.5,
+    37.1,
+    43.3,
+    34.3,
+    36.1,
+    36.3,
+    33.6,
+    41.5,
+    41.7
+   ],
+   "customdata": [
+    "t15.2023.08.13",
+    "t15.2023.08.18",
+    "t15.2023.08.20",
+    "t15.2023.09.01",
+    "t15.2023.09.03",
+    "t15.2023.09.24",
+    "t15.2023.09.29",
+    "t15.2023.10.01",
+    "t15.2023.10.06",
+    "t15.2023.10.13",
+    "t15.2023.10.20"
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#2a7fb8",
+    "line": {
+     "color": "white",
+     "width": 0.8
+    }
+   },
+   "legendgroup": "anchor",
+   "hovertemplate": "%{customdata}<br>day %{x}<br>%{y:.1f}\u00b0<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "anchor",
+   "xaxis": "x2",
+   "yaxis": "y2",
+   "x": [
+    27.0,
+    32.0,
+    34.0,
+    46.0,
+    48.0,
+    69.0,
+    74.0,
+    76.0,
+    81.0,
+    88.0,
+    95.0
+   ],
+   "y": [
+    194.1,
+    191.1,
+    192.0,
+    204.1,
+    206.2,
+    169.1,
+    184.2,
+    164.8,
+    160.0,
+    145.8,
+    169.1
+   ],
+   "customdata": [
+    "t15.2023.08.13",
+    "t15.2023.08.18",
+    "t15.2023.08.20",
+    "t15.2023.09.01",
+    "t15.2023.09.03",
+    "t15.2023.09.24",
+    "t15.2023.09.29",
+    "t15.2023.10.01",
+    "t15.2023.10.06",
+    "t15.2023.10.13",
+    "t15.2023.10.20"
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#2a7fb8",
+    "line": {
+     "color": "white",
+     "width": 0.8
+    }
+   },
+   "legendgroup": "anchor",
+   "showlegend": false,
+   "hovertemplate": "%{customdata}<br>day %{x}<br>PR %{y:.0f}<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "floor",
+   "xaxis": "x",
+   "yaxis": "y",
+   "x": [
+    41.0,
+    83.0,
+    90.0
+   ],
+   "y": [
+    39.7,
+    41.2,
+    41.2
+   ],
+   "customdata": [
+    "t15.2023.08.27",
+    "t15.2023.10.08",
+    "t15.2023.10.15"
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#7bb6d6",
+    "line": {
+     "color": "white",
+     "width": 0.8
+    }
+   },
+   "legendgroup": "floor",
+   "hovertemplate": "%{customdata}<br>day %{x}<br>%{y:.1f}\u00b0<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "floor",
+   "xaxis": "x2",
+   "yaxis": "y2",
+   "x": [
+    41.0,
+    83.0,
+    90.0
+   ],
+   "y": [
+    202.7,
+    161.7,
+    159.0
+   ],
+   "customdata": [
+    "t15.2023.08.27",
+    "t15.2023.10.08",
+    "t15.2023.10.15"
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#7bb6d6",
+    "line": {
+     "color": "white",
+     "width": 0.8
+    }
+   },
+   "legendgroup": "floor",
+   "showlegend": false,
+   "hovertemplate": "%{customdata}<br>day %{x}<br>PR %{y:.0f}<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "future early",
+   "xaxis": "x",
+   "yaxis": "y",
+   "x": [
+    223.0,
+    235.0,
+    242.0,
+    244.0,
+    298.0,
+    333.0,
+    368.0,
+    370.0,
+    377.0
+   ],
+   "y": [
+    59.9,
+    59.3,
+    58.2,
+    57.2,
+    59.5,
+    60.0,
+    62.3,
+    62.4,
+    63.3
+   ],
+   "customdata": [
+    "t15.2024.02.25",
+    "t15.2024.03.08",
+    "t15.2024.03.15",
+    "t15.2024.03.17",
+    "t15.2024.05.10",
+    "t15.2024.06.14",
+    "t15.2024.07.19",
+    "t15.2024.07.21",
+    "t15.2024.07.28"
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#e08214",
+    "line": {
+     "color": "white",
+     "width": 0.8
+    }
+   },
+   "legendgroup": "future_early",
+   "hovertemplate": "%{customdata}<br>day %{x}<br>%{y:.1f}\u00b0<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "future early",
+   "xaxis": "x2",
+   "yaxis": "y2",
+   "x": [
+    223.0,
+    235.0,
+    242.0,
+    244.0,
+    298.0,
+    333.0,
+    368.0,
+    370.0,
+    377.0
+   ],
+   "y": [
+    144.6,
+    131.7,
+    131.3,
+    151.0,
+    140.9,
+    155.0,
+    105.0,
+    151.7,
+    147.2
+   ],
+   "customdata": [
+    "t15.2024.02.25",
+    "t15.2024.03.08",
+    "t15.2024.03.15",
+    "t15.2024.03.17",
+    "t15.2024.05.10",
+    "t15.2024.06.14",
+    "t15.2024.07.19",
+    "t15.2024.07.21",
+    "t15.2024.07.28"
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#e08214",
+    "line": {
+     "color": "white",
+     "width": 0.8
+    }
+   },
+   "legendgroup": "future_early",
+   "showlegend": false,
+   "hovertemplate": "%{customdata}<br>day %{x}<br>PR %{y:.0f}<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "future late",
+   "xaxis": "x",
+   "yaxis": "y",
+   "x": [
+    543.0,
+    545.0,
+    606.0,
+    608.0,
+    622.0,
+    636.0
+   ],
+   "y": [
+    63.2,
+    64.6,
+    60.2,
+    59.7,
+    62.1,
+    60.6
+   ],
+   "customdata": [
+    "t15.2025.01.10",
+    "t15.2025.01.12",
+    "t15.2025.03.14",
+    "t15.2025.03.16",
+    "t15.2025.03.30",
+    "t15.2025.04.13"
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#b2182b",
+    "line": {
+     "color": "white",
+     "width": 0.8
+    }
+   },
+   "legendgroup": "future_late",
+   "hovertemplate": "%{customdata}<br>day %{x}<br>%{y:.1f}\u00b0<extra></extra>"
+  },
+  {
+   "type": "scatter",
+   "mode": "markers",
+   "name": "future late",
+   "xaxis": "x2",
+   "yaxis": "y2",
+   "x": [
+    543.0,
+    545.0,
+    606.0,
+    608.0,
+    622.0,
+    636.0
+   ],
+   "y": [
+    101.3,
+    132.6,
+    109.5,
+    132.6,
+    108.5,
+    139.4
+   ],
+   "customdata": [
+    "t15.2025.01.10",
+    "t15.2025.01.12",
+    "t15.2025.03.14",
+    "t15.2025.03.16",
+    "t15.2025.03.30",
+    "t15.2025.04.13"
+   ],
+   "marker": {
+    "size": 9,
+    "color": "#b2182b",
+    "line": {
+     "color": "white",
+     "width": 0.8
+    }
+   },
+   "legendgroup": "future_late",
+   "showlegend": false,
+   "hovertemplate": "%{customdata}<br>day %{x}<br>PR %{y:.0f}<extra></extra>"
+  }
+ ],
+ "layout": {
+  "title": {
+   "text": "What kind of drift? (supporting, heavily caveated)",
+   "x": 0.5,
+   "xanchor": "center",
+   "font": {
+    "size": 17
+   }
+  },
+  "font": {
+   "family": "system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+   "size": 13,
+   "color": "#5b6169"
+  },
+  "paper_bgcolor": "rgba(0,0,0,0)",
+  "plot_bgcolor": "rgba(0,0,0,0)",
+  "margin": {
+   "l": 70,
+   "r": 30,
+   "t": 70,
+   "b": 70
+  },
+  "height": 470,
+  "hovermode": "closest",
+  "legend": {
+   "x": 0.5,
+   "y": 1.13,
+   "xanchor": "center",
+   "orientation": "h",
+   "bgcolor": "rgba(0,0,0,0)"
+  },
+  "xaxis": {
+   "title": {
+    "text": "Days since training"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "domain": [
+    0,
+    0.44
+   ],
+   "anchor": "y"
+  },
+  "yaxis": {
+   "title": {
+    "text": "Mean principal angle (\u00b0)"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "anchor": "x",
+   "range": [
+    25,
+    70
+   ]
+  },
+  "xaxis2": {
+   "title": {
+    "text": "Days since training"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "domain": [
+    0.56,
+    1.0
+   ],
+   "anchor": "y2"
+  },
+  "yaxis2": {
+   "title": {
+    "text": "Participation ratio (effective dim.)"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "anchor": "x2"
+  },
+  "annotations": [
+   {
+    "x": 0.2,
+    "xref": "paper",
+    "y": 1.05,
+    "yref": "paper",
+    "text": "<b>The code rotates over time\u2026</b>",
+    "showarrow": false,
+    "font": {
+     "size": 14,
+     "color": "#5b6169"
+    },
+    "xanchor": "center"
+   },
+   {
+    "x": 0.8,
+    "xref": "paper",
+    "y": 1.05,
+    "yref": "paper",
+    "text": "<b>\u2026and its effective dimensionality collapses</b>",
+    "showarrow": false,
+    "font": {
+     "size": 14,
+     "color": "#5b6169"
+    },
+    "xanchor": "center"
+   }
+  ]
+ }
+}

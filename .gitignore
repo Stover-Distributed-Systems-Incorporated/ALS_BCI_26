@@ -1,0 +1,39 @@
+# Neural datasets and model artifacts
+/data/
+*.nwb
+*.h5
+*.hdf5
+*.mat
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tar.gz
+*.zip
+trained_models/
+
+# Credentials and local configuration
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*.creds
+.dryad_creds
+
+# Generated output and caches
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments and editors
+.venv/
+venv/
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,222 @@
+{
+  "n_sessions_done": 17,
+  "rung_param_counts": {
+    "diagonal": 1024,
+    "lowrank8": 8704,
+    "rotation": 131328,
+    "dense": 262656
+  },
+  "P1_blowups": [
+    {
+      "session": "t15.2024.03.15",
+      "rung": "dense",
+      "recovery_pts": -18.1
+    },
+    {
+      "session": "t15.2024.03.17",
+      "rung": "rotation",
+      "recovery_pts": -15.2
+    },
+    {
+      "session": "t15.2024.05.10",
+      "rung": "rotation",
+      "recovery_pts": -8.8
+    },
+    {
+      "session": "t15.2024.07.19",
+      "rung": "lowrank8",
+      "recovery_pts": -4.5
+    },
+    {
+      "session": "t15.2024.07.21",
+      "rung": "rotation",
+      "recovery_pts": -3.7
+    },
+    {
+      "session": "t15.2024.07.28",
+      "rung": "rotation",
+      "recovery_pts": -1.1
+    },
+    {
+      "session": "t15.2025.01.10",
+      "rung": "diagonal",
+      "recovery_pts": -5.5
+    },
+    {
+      "session": "t15.2025.01.10",
+      "rung": "lowrank8",
+      "recovery_pts": -2.8
+    },
+    {
+      "session": "t15.2025.01.10",
+      "rung": "rotation",
+      "recovery_pts": -4.5
+    },
+    {
+      "session": "t15.2025.01.12",
+      "rung": "lowrank8",
+      "recovery_pts": -0.9
+    },
+    {
+      "session": "t15.2025.03.14",
+      "rung": "diagonal",
+      "recovery_pts": -11.1
+    },
+    {
+      "session": "t15.2025.03.14",
+      "rung": "lowrank8",
+      "recovery_pts": -4.4
+    },
+    {
+      "session": "t15.2025.03.14",
+      "rung": "dense",
+      "recovery_pts": -7.1
+    },
+    {
+      "session": "t15.2025.03.16",
+      "rung": "diagonal",
+      "recovery_pts": -0.8
+    },
+    {
+      "session": "t15.2025.03.16",
+      "rung": "lowrank8",
+      "recovery_pts": -3.0
+    },
+    {
+      "session": "t15.2025.03.30",
+      "rung": "diagonal",
+      "recovery_pts": -4.6
+    },
+    {
+      "session": "t15.2025.03.30",
+      "rung": "lowrank8",
+      "recovery_pts": -5.4
+    },
+    {
+      "session": "t15.2025.04.13",
+      "rung": "diagonal",
+      "recovery_pts": -4.0
+    },
+    {
+      "session": "t15.2025.04.13",
+      "rung": "lowrank8",
+      "recovery_pts": -5.7
+    },
+    {
+      "session": "t15.2025.04.13",
+      "rung": "rotation",
+      "recovery_pts": -2.9
+    },
+    {
+      "session": "t15.2025.04.13",
+      "rung": "dense",
+      "recovery_pts": -7.3
+    },
+    {
+      "session": "t15.2023.08.27",
+      "rung": "diagonal",
+      "recovery_pts": -2.7
+    },
+    {
+      "session": "t15.2023.08.27",
+      "rung": "lowrank8",
+      "recovery_pts": -3.5
+    },
+    {
+      "session": "t15.2023.08.27",
+      "rung": "rotation",
+      "recovery_pts": -5.5
+    },
+    {
+      "session": "t15.2023.08.27",
+      "rung": "dense",
+      "recovery_pts": -9.3
+    },
+    {
+      "session": "t15.2023.10.15",
+      "rung": "diagonal",
+      "recovery_pts": -1.5
+    },
+    {
+      "session": "t15.2023.10.15",
+      "rung": "lowrank8",
+      "recovery_pts": -2.0
+    },
+    {
+      "session": "t15.2023.10.15",
+      "rung": "rotation",
+      "recovery_pts": -0.3
+    },
+    {
+      "session": "t15.2023.10.15",
+      "rung": "dense",
+      "recovery_pts": -3.2
+    }
+  ],
+  "P2_upperbound_violations": [
+    {
+      "session": "t15.2024.02.25",
+      "dense": 8.1,
+      "best_lower": 17.0
+    },
+    {
+      "session": "t15.2024.03.15",
+      "dense": -18.1,
+      "best_lower": 10.7
+    },
+    {
+      "session": "t15.2024.06.14",
+      "dense": 18.3,
+      "best_lower": 19.6
+    },
+    {
+      "session": "t15.2024.07.28",
+      "dense": 0.5,
+      "best_lower": 8.8
+    },
+    {
+      "session": "t15.2025.01.12",
+      "dense": 26.6,
+      "best_lower": 28.7
+    },
+    {
+      "session": "t15.2025.03.14",
+      "dense": -7.1,
+      "best_lower": 0.1
+    },
+    {
+      "session": "t15.2025.03.16",
+      "dense": 4.1,
+      "best_lower": 7.3
+    },
+    {
+      "session": "t15.2025.03.30",
+      "dense": 1.6,
+      "best_lower": 14.4
+    },
+    {
+      "session": "t15.2025.04.13",
+      "dense": -7.3,
+      "best_lower": -2.9
+    },
+    {
+      "session": "t15.2023.08.27",
+      "dense": -9.3,
+      "best_lower": -2.7
+    },
+    {
+      "session": "t15.2023.10.15",
+      "dense": -3.2,
+      "best_lower": -0.3
+    }
+  ],
+  "P3_dof_monotone_fraction": 0.0,
+  "P4_rotation": {
+    "mean": 4.6,
+    "sd": 11.4,
+    "min": -15.2,
+    "max": 28.7,
+    "n_negative": 8
+  },
+  "P5_null_helped": []
+}

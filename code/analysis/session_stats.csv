@@ -1,0 +1,46 @@
+session,date,val_per,val_phonemes,n_val_trials,n_train_trials,dominant_corpus,corpus_mix,days_since_start
+t15.2023.08.11,2023-08-11,,0,0,288,50-Word,"{""50-Word"": 7}",0
+t15.2023.08.13,2023-08-13,7.9,962,35,348,Switchboard,"{""Switchboard"": 9, ""50-Word"": 2}",2
+t15.2023.08.18,2023-08-18,6.29,1193,49,197,Switchboard,"{""Switchboard"": 6}",7
+t15.2023.08.20,2023-08-20,4.77,1259,48,278,Switchboard,"{""Switchboard"": 8}",9
+t15.2023.08.25,2023-08-25,8.28,664,25,88,Switchboard,"{""Switchboard"": 3}",14
+t15.2023.08.27,2023-08-27,15.92,622,25,150,Switchboard,"{""Switchboard"": 4}",16
+t15.2023.09.01,2023-09-01,3.65,1232,49,297,Switchboard,"{""Switchboard"": 8}",21
+t15.2023.09.03,2023-09-03,11.76,842,34,322,Switchboard,"{""Switchboard"": 9}",23
+t15.2023.09.24,2023-09-24,7.52,824,35,245,Switchboard,"{""Switchboard"": 8, ""50-Word"": 1}",44
+t15.2023.09.29,2023-09-29,9.89,1567,48,153,Switchboard,"{""Switchboard"": 7, ""Openwebtext"": 1}",49
+t15.2023.10.01,2023-10-01,12.81,1514,44,218,Switchboard,"{""Switchboard"": 7, ""Openwebtext"": 1}",51
+t15.2023.10.06,2023-10-06,7.1,929,36,174,Switchboard,"{""Switchboard"": 6, ""50-Word"": 1}",56
+t15.2023.10.08,2023-10-08,16.91,739,17,284,Switchboard,"{""Switchboard"": 7, ""Openwebtext"": 2}",58
+t15.2023.10.13,2023-10-13,14.51,1289,44,155,Switchboard,"{""Switchboard"": 5, ""Random"": 1}",63
+t15.2023.10.15,2023-10-15,11.27,1517,44,239,Switchboard,"{""Switchboard"": 6, ""Openwebtext"": 1}",65
+t15.2023.10.20,2023-10-20,16.11,298,9,98,Switchboard,"{""Switchboard"": 2, ""Harvard"": 1}",70
+t15.2023.10.22,2023-10-22,9.47,898,33,134,Switchboard,"{""Switchboard"": 3, ""Freq words"": 3, ""Harvard"": 1}",72
+t15.2023.11.03,2023-11-03,14.45,1474,50,149,Freq words,"{""Freq words"": 3, ""Harvard"": 1, ""Switchboard"": 1}",84
+t15.2023.11.04,2023-11-04,2.05,293,15,80,Freq words,"{""Freq words"": 3}",85
+t15.2023.11.17,2023-11-17,1.4,643,25,100,Freq words,"{""Freq words"": 3}",98
+t15.2023.11.19,2023-11-19,1.4,501,20,60,Freq words,"{""Freq words"": 3}",100
+t15.2023.11.26,2023-11-26,4.86,1380,44,198,Freq words,"{""Freq words"": 6, ""Random"": 1}",107
+t15.2023.12.03,2023-12-03,4.83,952,34,228,Freq words,"{""Freq words"": 6, ""Switchboard"": 1}",114
+t15.2023.12.08,2023-12-08,3.53,1502,50,198,Freq words,"{""Freq words"": 8}",119
+t15.2023.12.10,2023-12-10,2.89,761,25,131,Freq words,"{""Freq words"": 4}",121
+t15.2023.12.17,2023-12-17,8.73,962,30,135,Freq words,"{""Freq words"": 4}",128
+t15.2023.12.29,2023-12-29,6.25,1457,50,198,Freq words,"{""Freq words"": 5, ""Switchboard"": 1}",140
+t15.2024.02.25,2024-02-25,6.6,712,23,193,Switchboard,"{""Switchboard"": 5}",198
+t15.2024.03.03,2024-03-03,,0,0,219,50-Word,"{""50-Word"": 4, ""Switchboard"": 1}",205
+t15.2024.03.08,2024-03-08,18.21,703,24,163,Switchboard,"{""Switchboard"": 5}",210
+t15.2024.03.15,2024-03-15,15.13,1599,48,239,Switchboard,"{""Switchboard"": 7}",217
+t15.2024.03.17,2024-03-17,7.32,1434,48,246,Switchboard,"{""Switchboard"": 7}",219
+t15.2024.04.25,2024-04-25,,0,0,364,50-Word,"{""50-Word"": 7, ""Switchboard"": 1}",258
+t15.2024.04.28,2024-04-28,,0,0,150,50-Word,"{""50-Word"": 3}",261
+t15.2024.05.10,2024-05-10,10.1,673,25,110,Switchboard,"{""Switchboard"": 4}",273
+t15.2024.06.14,2024-06-14,11.04,634,25,90,Switchboard,"{""Switchboard"": 4}",308
+t15.2024.07.19,2024-07-19,14.7,1517,48,169,Switchboard,"{""Switchboard"": 7}",343
+t15.2024.07.21,2024-07-21,4.69,1450,46,160,Switchboard,"{""Switchboard"": 6}",345
+t15.2024.07.28,2024-07-28,9.04,1360,48,161,Switchboard,"{""Switchboard"": 6}",352
+t15.2025.01.10,2025-01-10,24.24,726,23,106,Switchboard,"{""Switchboard"": 4}",518
+t15.2025.01.12,2025-01-12,9.24,1299,47,163,Switchboard,"{""Switchboard"": 6}",520
+t15.2025.03.14,2025-03-14,30.62,676,24,59,Switchboard,"{""Switchboard"": 5}",581
+t15.2025.03.16,2025-03-16,14.27,764,24,101,Switchboard,"{""Switchboard"": 4}",583
+t15.2025.03.30,2025-03-30,21.61,870,30,165,Switchboard,"{""Switchboard"": 6}",597
+t15.2025.04.13,2025-04-13,21.11,701,25,69,Switchboard,"{""Switchboard"": 3}",611

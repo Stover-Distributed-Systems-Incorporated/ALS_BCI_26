@@ -1,0 +1,387 @@
+{
+ "data": [
+  {
+   "type": "bar",
+   "x": [
+    "gradient-fit<br>(gentle)",
+    "gradient-fit<br>(aggressive)",
+    "closed-form<br>Procrustes"
+   ],
+   "y": [
+    0.0,
+    -229.9,
+    99.8
+   ],
+   "xaxis": "x",
+   "yaxis": "y",
+   "showlegend": false,
+   "marker": {
+    "color": [
+     "#b2182b",
+     "#b2182b",
+     "#2a924a"
+    ]
+   },
+   "hovertemplate": "%{x}<br>%{y:.0f}% of gap recovered<extra></extra>"
+  },
+  {
+   "type": "bar",
+   "x": [
+    "content<br>re-orientation",
+    "full-space<br>rotation",
+    "content<br>destroyed",
+    "nothing<br>wrong"
+   ],
+   "y": [
+    100.3,
+    57.2,
+    29.2,
+    0.0
+   ],
+   "xaxis": "x2",
+   "yaxis": "y2",
+   "showlegend": false,
+   "marker": {
+    "color": [
+     "#2a924a",
+     "#b8912a",
+     "#b2182b",
+     "#6f767d"
+    ]
+   },
+   "hovertemplate": "%{x}<br>%{y:.0f}% of gap recovered<extra></extra>"
+  }
+ ],
+ "layout": {
+  "title": {
+   "text": "Building \u2014 and calibrating \u2014 an honest instrument",
+   "x": 0.5,
+   "xanchor": "center",
+   "font": {
+    "size": 17
+   }
+  },
+  "font": {
+   "family": "system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif",
+   "size": 13,
+   "color": "#5b6169"
+  },
+  "paper_bgcolor": "rgba(0,0,0,0)",
+  "plot_bgcolor": "rgba(0,0,0,0)",
+  "margin": {
+   "l": 70,
+   "r": 30,
+   "t": 70,
+   "b": 70
+  },
+  "height": 520,
+  "hovermode": "closest",
+  "legend": {
+   "bgcolor": "rgba(0,0,0,0)",
+   "bordercolor": "rgba(0,0,0,0)"
+  },
+  "xaxis": {
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "domain": [
+    0.0,
+    0.44
+   ],
+   "anchor": "y"
+  },
+  "yaxis": {
+   "title": {
+    "text": "% of the accuracy gap recovered"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "range": [
+    -120,
+    125
+   ],
+   "anchor": "x"
+  },
+  "xaxis2": {
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "domain": [
+    0.56,
+    1.0
+   ],
+   "anchor": "y2"
+  },
+  "yaxis2": {
+   "title": {
+    "text": "% of the accuracy gap recovered"
+   },
+   "showgrid": true,
+   "gridcolor": "rgba(128,128,128,0.18)",
+   "zeroline": false,
+   "linecolor": "rgba(128,128,128,0.18)",
+   "ticks": "outside",
+   "tickcolor": "rgba(128,128,128,0.18)",
+   "ticklen": 4,
+   "automargin": true,
+   "range": [
+    -10,
+    122
+   ],
+   "anchor": "x2"
+  },
+  "shapes": [
+   {
+    "type": "line",
+    "xref": "x",
+    "x0": -0.5,
+    "x1": 2.5,
+    "yref": "y",
+    "y0": 0,
+    "y1": 0,
+    "line": {
+     "color": "rgba(128,128,128,0.45)",
+     "width": 1,
+     "dash": "solid"
+    },
+    "opacity": 1
+   },
+   {
+    "type": "line",
+    "xref": "x",
+    "x0": -0.5,
+    "x1": 2.5,
+    "yref": "y",
+    "y0": 100,
+    "y1": 100,
+    "line": {
+     "color": "#2a924a",
+     "width": 1,
+     "dash": "dot"
+    },
+    "opacity": 0.5
+   },
+   {
+    "type": "line",
+    "xref": "x2",
+    "x0": -0.5,
+    "x1": 3.5,
+    "yref": "y2",
+    "y0": 0,
+    "y1": 0,
+    "line": {
+     "color": "rgba(128,128,128,0.45)",
+     "width": 1,
+     "dash": "solid"
+    },
+    "opacity": 1
+   },
+   {
+    "type": "line",
+    "xref": "x2",
+    "x0": -0.5,
+    "x1": 3.5,
+    "yref": "y2",
+    "y0": 100,
+    "y1": 100,
+    "line": {
+     "color": "#2a924a",
+     "width": 1,
+     "dash": "dot"
+    },
+    "opacity": 0.5
+   }
+  ],
+  "annotations": [
+   {
+    "x": 0.2,
+    "xref": "paper",
+    "y": 1.06,
+    "yref": "paper",
+    "text": "<b>Fitting the re-aiming map: what worked</b>",
+    "showarrow": false,
+    "font": {
+     "size": 14,
+     "color": "#5b6169"
+    },
+    "xanchor": "center"
+   },
+   {
+    "x": 0.8,
+    "xref": "paper",
+    "y": 1.06,
+    "yref": "paper",
+    "text": "<b>Calibrated response to known ground truth</b>",
+    "showarrow": false,
+    "font": {
+     "size": 14,
+     "color": "#5b6169"
+    },
+    "xanchor": "center"
+   },
+   {
+    "x": 0,
+    "xref": "x",
+    "y": 6.0,
+    "yref": "y",
+    "text": "0%",
+    "showarrow": false,
+    "font": {
+     "size": 12,
+     "color": "#222"
+    }
+   },
+   {
+    "x": 1,
+    "xref": "x",
+    "y": -108,
+    "yref": "y",
+    "text": "-230%  (off scale)",
+    "showarrow": false,
+    "font": {
+     "size": 12,
+     "color": "#b2182b"
+    }
+   },
+   {
+    "x": 2,
+    "xref": "x",
+    "y": 105.8,
+    "yref": "y",
+    "text": "100%",
+    "showarrow": false,
+    "font": {
+     "size": 12,
+     "color": "#222"
+    }
+   },
+   {
+    "x": 0,
+    "xref": "x2",
+    "y": 104.3,
+    "yref": "y2",
+    "text": "100%",
+    "showarrow": false,
+    "font": {
+     "size": 12
+    }
+   },
+   {
+    "x": 0,
+    "xref": "x2",
+    "y": 6,
+    "yref": "y2",
+    "text": "readout drift",
+    "showarrow": false,
+    "font": {
+     "size": 11,
+     "color": "white"
+    }
+   },
+   {
+    "x": 1,
+    "xref": "x2",
+    "y": 61.2,
+    "yref": "y2",
+    "text": "57%",
+    "showarrow": false,
+    "font": {
+     "size": 12
+    }
+   },
+   {
+    "x": 1,
+    "xref": "x2",
+    "y": 6,
+    "yref": "y2",
+    "text": "\u2248 real drift",
+    "showarrow": false,
+    "font": {
+     "size": 11,
+     "color": "white"
+    }
+   },
+   {
+    "x": 2,
+    "xref": "x2",
+    "y": 33.2,
+    "yref": "y2",
+    "text": "29%",
+    "showarrow": false,
+    "font": {
+     "size": 12
+    }
+   },
+   {
+    "x": 2,
+    "xref": "x2",
+    "y": 6,
+    "yref": "y2",
+    "text": "content loss",
+    "showarrow": false,
+    "font": {
+     "size": 11,
+     "color": "white"
+    }
+   },
+   {
+    "x": 3,
+    "xref": "x2",
+    "y": 4.0,
+    "yref": "y2",
+    "text": "0%",
+    "showarrow": false,
+    "font": {
+     "size": 12
+    }
+   },
+   {
+    "x": 3,
+    "xref": "x2",
+    "y": -6,
+    "yref": "y2",
+    "text": "identity",
+    "showarrow": false,
+    "font": {
+     "size": 11,
+     "color": "#5b6169"
+    }
+   },
+   {
+    "x": 2,
+    "xref": "x2",
+    "y": 48,
+    "yref": "y2",
+    "ax": 2,
+    "ay": 31.2,
+    "axref": "x2",
+    "ayref": "y2",
+    "text": "\u219212%<br>under guard",
+    "showarrow": true,
+    "arrowhead": 2,
+    "arrowcolor": "#aaa",
+    "font": {
+     "size": 11,
+     "color": "#5b6169"
+    }
+   }
+  ],
+  "bargap": 0.45
+ }
+}
